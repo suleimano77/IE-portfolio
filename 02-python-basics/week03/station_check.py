@@ -9,7 +9,6 @@ def main():
 
 
 def status(cycle, takt):
-  
     if cycle > takt:
         return "Bottleneck: this station can't keep up"
     elif cycle >= 0.9 * takt:
