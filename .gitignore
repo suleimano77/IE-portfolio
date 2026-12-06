@@ -20,3 +20,6 @@ wheels/
 ~$*
 Thumbs.db
 desktop.ini
+
+# Obsidian settings (when a folder is opened as a vault)
+.obsidian/
